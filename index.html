@@ -10,9 +10,11 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
     <script src="js/navigation.js" defer></script>
+    <script type="module" src="js/hero-scene.js"></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-atmosphere" aria-hidden="true"></div>
 
     <header class="site-header">
         <div class="container nav-shell">
@@ -37,43 +39,49 @@
         <section class="hero section-wrap" id="home">
             <div class="container hero-layout">
                 <div class="hero-copy">
-                    <p class="eyebrow"><span class="status-dot"></span> AI &amp; ROBOTICS STUDENT</p>
-                    <h1>Exploring the edge of <span>intelligent systems.</span></h1>
+                    <p class="eyebrow"><span class="status-dot"></span> AUTONOMOUS ROBOTICS / AI</p>
+                    <h1>Intelligence takes <span>shape.</span></h1>
                     <p class="hero-description">
-                        I'm Abhilash — a student interested in robotics, autonomous systems
-                        and practical AI. I learn by building, testing and improving real projects.
+                        I'm Abhilash, an Artificial Intelligence and Robotics student exploring autonomous systems, ROS 2 simulation and applied AI—from digital environments to machines that interact with the world.
                     </p>
                     <div class="hero-actions">
                         <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
                         <a class="button button-quiet" href="https://github.com/abhi1228-DAM" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="hero-meta">
-                        <span>Based in Bengaluru, India</span>
+                        <span>ROBOTICS / AUTONOMY</span>
                         <span class="meta-divider" aria-hidden="true"></span>
-                        <span>B.Tech · AI &amp; Robotics</span>
+                        <span>ROS 2 · GAZEBO · EDGE AI</span>
                     </div>
                 </div>
 
-                <aside class="focus-card" aria-label="Areas of interest">
-                    <div class="focus-card-top">
-                        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                        <span class="mono-label">AREAS OF INTEREST</span>
+                <div class="scene-column">
+                    <div class="scene-frame" id="robot-scene" aria-label="Interactive 3D exploded-view concept model of an autonomous mobile robotics platform">
+                        <div class="scene-topbar">
+                            <span class="scene-index"><i></i> AUTONOMOUS PLATFORM / 001</span>
+                            <span class="scene-live">INTERACTIVE 3D</span>
+                        </div>
+                        <canvas id="robot-canvas" aria-hidden="true"></canvas>
+                        <div class="scene-fallback" aria-hidden="true">
+                            <div class="fallback-shell"></div>
+                            <div class="fallback-compute"></div>
+                            <div class="fallback-chassis"></div>
+                            <div class="fallback-wheel fallback-wheel-a"></div>
+                            <div class="fallback-wheel fallback-wheel-b"></div>
+                            <div class="fallback-wheel fallback-wheel-c"></div>
+                            <div class="fallback-wheel fallback-wheel-d"></div>
+                            <div class="fallback-lidar"></div>
+                        </div>
+                        <div class="scene-callout callout-sensors"><span>01</span> SENSOR ARRAY</div>
+                        <div class="scene-callout callout-compute"><span>02</span> EDGE COMPUTE</div>
+                        <div class="scene-callout callout-mobility"><span>03</span> MOBILITY SYSTEM</div>
+                        <div class="scene-caption">
+                            <span class="caption-kicker">EXPLODED ENGINEERING VIEW</span>
+                            <strong>Perception. Compute. Motion.</strong>
+                            <span class="caption-note">Conceptual 3D assembly inspired by robotics systems — not a hardware specification.</span>
+                        </div>
                     </div>
-                    <div class="focus-orbit" aria-hidden="true">
-                        <div class="orbit orbit-one"></div>
-                        <div class="orbit orbit-two"></div>
-                        <div class="orbit-core"><span>AI</span></div>
-                        <span class="orbit-node node-one">ROS</span>
-                        <span class="orbit-node node-two">EDGE</span>
-                        <span class="orbit-node node-three">ML</span>
-                    </div>
-                    <div class="focus-list">
-                        <div><span>01</span> Robotics &amp; autonomy</div>
-                        <div><span>02</span> Edge AI systems</div>
-                        <div><span>03</span> Applied machine learning</div>
-                    </div>
-                    <p class="card-footnote">Learning through practical experimentation.</p>
-                </aside>
+                </div>
             </div>
             <div class="hero-glow" aria-hidden="true"></div>
         </section>
@@ -135,7 +143,7 @@
                 <div class="section-heading section-heading-row">
                     <div>
                         <p class="eyebrow">03 / SELECTED WORK</p>
-                        <h2>Projects in <span>progress.</span></h2>
+                        <h2>Systems built through <span>experimentation.</span></h2>
                     </div>
                     <p class="heading-note">A selection of projects where I apply what I learn.</p>
                 </div>
