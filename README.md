@@ -98,3 +98,15 @@ Add screenshots of the desktop layout and mobile layout to the \`images/\` folde
 ## Project accuracy
 
 Project descriptions are summaries of the work and learning areas. The hero rover is a conceptual 3D assembly inspired by autonomous robotics system architecture. It is not a physical build, exact bill of materials or hardware specification. Project-card artwork is illustrative. No performance results, physical robot builds or research novelty claims are implied.
+
+
+## Project Documentation
+
+The full assignment documentation, including project overview, objectives, setup instructions, code structure, technical requirement mapping and working screenshots:
+
+[Open Project Documentation](docs/PROJECT_DOCUMENTATION.md)
+
+## Application Screenshots
+
+- [Desktop screenshot](images/portfolio-desktop-final.png)
+- [Mobile screenshot](images/portfolio-mobile.png)
